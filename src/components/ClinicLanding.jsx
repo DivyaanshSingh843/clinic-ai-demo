@@ -91,12 +91,14 @@ export default function ClinicLanding({ client, slug, studio, isPreview }) {
             <a href="#book" className="hover:text-stone-900">Book Online</a>
           </nav>
           <div className="flex items-center gap-2.5">
-            <a
-              href={`tel:${client.phone}`}
-              className="hidden items-center gap-1.5 rounded-full border border-stone-200 px-3.5 py-2 text-xs font-semibold text-stone-700 hover:bg-stone-100 sm:inline-flex"
-            >
-              <Phone className="h-3.5 w-3.5" /> {client.phone}
-            </a>
+            {client.phone && (
+              <a
+                href={`tel:${client.phone}`}
+                className="hidden items-center gap-1.5 rounded-full border border-stone-200 px-3.5 py-2 text-xs font-semibold text-stone-700 hover:bg-stone-100 sm:inline-flex"
+              >
+                <Phone className="h-3.5 w-3.5" /> {client.phone}
+              </a>
+            )}
             <a
               href="#book"
               className={`rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm ${theme.primaryBtn}`}
@@ -112,9 +114,15 @@ export default function ClinicLanding({ client, slug, studio, isPreview }) {
           <div className="lg:col-span-7">
             <div className={`mb-5 inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold ${theme.badgeBg}`}>
               <Star className="h-3.5 w-3.5 fill-current" />
-              <span>{client.rating} ★ Rated</span>
-              <span className="opacity-60">•</span>
-              <span>{client.reviewCount}+ Verified Local Patients</span>
+              {client.rating && client.reviewCount ? (
+                <>
+                  <span>{client.rating} ★ Rated</span>
+                  <span className="opacity-60">•</span>
+                  <span>{client.reviewCount}+ Verified Local Patients</span>
+                </>
+              ) : (
+                <span>{client.category} · Accepting New Patients in {client.city}</span>
+              )}
             </div>
 
             <h1 className="font-serif-display text-4xl leading-[1.06] tracking-tight text-stone-950 sm:text-6xl">
@@ -234,12 +242,16 @@ export default function ClinicLanding({ client, slug, studio, isPreview }) {
               Patient Stories
             </p>
             <h2 className="font-serif-display mt-2 text-3xl text-stone-950 sm:text-4xl">
-              Trusted by {client.reviewCount}+ neighbors in {client.city}.
+              {client.reviewCount
+                ? `Trusted by ${client.reviewCount}+ neighbors in ${client.city}.`
+                : `Trusted by patients across ${client.city}.`}
             </h2>
           </div>
-          <div className="text-sm font-semibold text-stone-700">
-            Average Rating: {client.rating} / 5.0 ★
-          </div>
+          {client.rating && (
+            <div className="text-sm font-semibold text-stone-700">
+              Average Rating: {client.rating} / 5.0 ★
+            </div>
+          )}
         </div>
 
         <div className="mt-8 grid gap-5 md:grid-cols-3">
@@ -277,10 +289,12 @@ export default function ClinicLanding({ client, slug, studio, isPreview }) {
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-stone-500" />
                 <span>{client.address}</span>
               </p>
-              <p className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-stone-500" />
-                <span>{client.phone}</span>
-              </p>
+              {client.phone && (
+                <p className="flex items-center gap-2.5">
+                  <Phone className="h-4 w-4 shrink-0 text-stone-500" />
+                  <span>{client.phone}</span>
+                </p>
+              )}
               <p className="flex items-center gap-2.5">
                 <Clock className="h-4 w-4 shrink-0 text-stone-500" />
                 <span>{client.hours}</span>

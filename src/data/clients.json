@@ -8,123 +8,304 @@
     "offerPrice": "$400",
     "turnaround": "48 hours"
   },
-  "defaultSlug": "apex-dental-austin",
+  "defaultSlug": "cloud-dental-austin",
   "clients": {
-    "apex-dental-austin": {
-      "name": "Apex Family & Cosmetic Dental",
-      "shortName": "Apex Dental",
+    "cloud-dental-austin": {
+      "name": "Cloud Dental",
+      "shortName": "Cloud Dental",
       "category": "Dental Clinic",
+      "kind": "dental",
+      "region": "US #1",
       "city": "Austin, TX",
-      "address": "2408 South Congress Ave, Suite 110, Austin, TX 78704",
-      "phone": "(512) 555-0194",
-      "email": "care@apexdentalaustin.example",
-      "rating": "4.9",
-      "reviewCount": 214,
+      "phone": "+1 737-258-4554",
+      "email": "info@clouddentalaustin.com",
+      "website": "https://www.clouddentalaustin.com/",
       "theme": "emerald",
-      "tagline": "Modern cosmetic, implant, and family dentistry without the wait.",
-      "hours": "Mon–Fri 8:00 AM – 6:00 PM · Sat 9:00 AM – 2:00 PM",
-      "insuranceNote": "Most major PPO plans accepted · 0% APR financing available",
-      "services": [
-        {
-          "name": "Invisalign & Clear Aligners",
-          "price": "From $149/mo",
-          "duration": "30-min 3D scan",
-          "description": "Digital intraoral scanning with same-day smile simulation and predictable alignment."
-        },
-        {
-          "name": "Porcelain Veneers & Whitening",
-          "price": "From $395",
-          "duration": "1–2 visits",
-          "description": "Natural-translucency veneers and sensitivity-free chairside whitening."
-        },
-        {
-          "name": "Single-Tooth Implants",
-          "price": "Free CT consult",
-          "duration": "Guided 3D placement",
-          "description": "Permanent, titanium-guided implants designed to match your natural bite."
-        },
-        {
-          "name": "Same-Day Emergency Care",
-          "price": "Same-day slots",
-          "duration": "45-min relief",
-          "description": "Immediate evaluation for toothaches, chipped teeth, or lost crowns."
-        }
-      ],
-      "testimonials": [
-        {
-          "author": "Rachel M.",
-          "treatment": "Invisalign",
-          "quote": "Booked online at 10 PM and had my 3D scan the next afternoon. Zero waiting room stress."
-        },
-        {
-          "author": "David K.",
-          "treatment": "Dental Implant",
-          "quote": "Transparent pricing upfront and the gentlest team in Austin."
-        },
-        {
-          "author": "Priya S.",
-          "treatment": "Whitening & Cleaning",
-          "quote": "Everything felt calm, modern, and clear from the first message."
-        }
-      ]
+      "tagline": "Modern cosmetic and family dentistry in Austin with instant 30-second mobile booking.",
+      "auditNote": "2.9s server / 9.1s Chrome load causing mobile patient drop-off, with no 24/7 AI booking concierge."
     },
-    "lumina-medspa-london": {
-      "name": "Lumina Aesthetics & MedSpa",
-      "shortName": "Lumina MedSpa",
+    "adc-plano": {
+      "name": "Aesthetic Dentistry Centre Plano",
+      "shortName": "ADC Plano",
+      "category": "Cosmetic Dental Clinic",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Plano, TX",
+      "phone": "(972) 382-6855",
+      "email": "appointments@adcplano.com",
+      "website": "https://www.adcplano.com/",
+      "theme": "navy",
+      "tagline": "Precision cosmetic, veneer, and restorative dentistry tailored to your smile in Plano.",
+      "auditNote": "3.8s load time, missing homepage H1 structure, and no instant on-page booking widget."
+    },
+    "forte-implant-plano": {
+      "name": "Forte Implant Center (Dr. Lee Fitzgerald)",
+      "shortName": "Forte Implant Center",
+      "category": "Implant & Surgical Center",
+      "kind": "implant",
+      "region": "US #1",
+      "city": "Plano, TX",
+      "phone": "(972) 612-7800",
+      "email": "laura@forteimplantcenter.com",
+      "website": "https://www.forteimplantcenter.com/",
+      "theme": "navy",
+      "tagline": "Dedicated dental implant and full-arch restoration led by Dr. Lee Fitzgerald.",
+      "auditNote": "3.3s–6.0s load speed and no real-time implant consultation scheduler on the homepage."
+    },
+    "ruaa-medspa-sugarland": {
+      "name": "Ruaa MedSpa",
+      "shortName": "Ruaa MedSpa",
       "category": "MedSpa & Skin Clinic",
-      "city": "Chelsea, London",
-      "address": "118 King's Road, Chelsea, London SW3 4TX",
-      "phone": "+44 20 7946 0821",
-      "email": "concierge@luminamedspa.example",
-      "rating": "4.8",
-      "reviewCount": 168,
+      "kind": "medspa",
+      "region": "US #1",
+      "city": "Sugar Land, TX",
+      "phone": "(713) 715-1515",
+      "email": "lip@ruaamedspa.com",
+      "website": "https://ruaamedicalspa.com/",
       "theme": "rose",
-      "tagline": "Doctor-led skin rejuvenation, laser facials, and subtle aesthetic medicine.",
-      "hours": "Tue–Sat 9:30 AM – 7:00 PM",
-      "insuranceNote": "Complimentary clinician skin assessment on first visit",
-      "services": [
-        {
-          "name": "HydraFacial & Medical Peels",
-          "price": "From £165",
-          "duration": "45 mins",
-          "description": "Deep lymphatic cleansing, hydration infusion, and barrier restoration."
-        },
-        {
-          "name": "BBL & Laser Skin Renewal",
-          "price": "From £290",
-          "duration": "40 mins",
-          "description": "Targeted pigment, redness, and collagen remodeling with minimal downtime."
-        },
-        {
-          "name": "Subtle Anti-Wrinkle & Skin Boosters",
-          "price": "Doctor-led",
-          "duration": "30 mins",
-          "description": "Conservative, anatomy-first treatments tailored to natural expression."
-        },
-        {
-          "name": "Acne & Scar Remodeling",
-          "price": "Custom plan",
-          "duration": "45 mins",
-          "description": "RF microneedling paired with medical-grade skincare protocols."
-        }
-      ],
-      "testimonials": [
-        {
-          "author": "Charlotte H.",
-          "treatment": "Laser Renewal",
-          "quote": "Finally a clinic that listens and gives honest, understated results."
-        },
-        {
-          "author": "Elena P.",
-          "treatment": "HydraFacial",
-          "quote": "Instant booking confirmation and zero pushy upselling."
-        },
-        {
-          "author": "Marcus T.",
-          "treatment": "Skin Booster",
-          "quote": "Spotless clinic and clear aftercare follow-up."
-        }
-      ]
+      "tagline": "Physician-guided aesthetics, injectables, and skin rejuvenation in Sugar Land.",
+      "auditNote": "Homepage <title> currently reads 'Home', 10.1s load time, and no instant booking CTA."
+    },
+    "rania-aesthetic-sugarland": {
+      "name": "Rania Aesthetic Studio",
+      "shortName": "Rania Aesthetic",
+      "category": "Solo MD MedSpa",
+      "kind": "medspa",
+      "region": "US #1",
+      "city": "Sugar Land, TX",
+      "phone": "(832) 400-2763",
+      "email": "info@raniaaestheticsstudio.com",
+      "website": "https://www.raniaaestheticstudio.com/",
+      "theme": "rose",
+      "tagline": "Solo-MD aesthetic medicine delivering natural skin and facial harmony in Sugar Land.",
+      "auditNote": "5.4s load speed and no real-time online consultation booking widget for after-hours visitors."
+    },
+    "sarasota-oral-implant": {
+      "name": "Sarasota Oral & Implant Surgery",
+      "shortName": "Sarasota Oral & Implant",
+      "category": "Oral & Implant Surgery",
+      "kind": "implant",
+      "region": "US #1",
+      "city": "Sarasota, FL",
+      "phone": "+1 941-231-5661",
+      "email": "frontdesk@srqimplant.com",
+      "website": "https://www.sarasotaoms.com/",
+      "theme": "navy",
+      "tagline": "Trusted oral surgery and 3D-guided dental implants serving Sarasota patients.",
+      "auditNote": "3.2s–6.1s load time with no prominent hero booking CTA or instant patient concierge."
+    },
+    "modern-smile-sarasota": {
+      "name": "Modern Smile Design",
+      "shortName": "Modern Smile Design",
+      "category": "Cosmetic Dental Clinic",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Sarasota, FL",
+      "phone": "(941) 231-8121",
+      "email": "modernsmiledesign@gmail.com",
+      "website": "https://modernsmilesdesign.com/",
+      "theme": "emerald",
+      "tagline": "Personalized cosmetic and restorative dentistry designed around calm comfort.",
+      "auditNote": "32.9s server / 16.4s Chrome load time on a DIY layout with no instant booking widget."
+    },
+    "florida-implant-naples": {
+      "name": "Florida Dental Implant Institute",
+      "shortName": "FL Implant Institute",
+      "category": "Implant Center",
+      "kind": "implant",
+      "region": "US #1",
+      "city": "Naples, FL",
+      "phone": "(239) 402-5464",
+      "email": "info@implantcenternearme.com",
+      "website": "https://www.implantcenternearme.com/",
+      "theme": "navy",
+      "tagline": "Comprehensive dental implants and smile reconstruction in Naples, FL.",
+      "auditNote": "9.2s page load and your hero 'Book Now' button currently points to a dead # anchor."
+    },
+    "peace-love-med-boca": {
+      "name": "Peace Love Med Aesthetic Rejuvenation",
+      "shortName": "Peace Love Med",
+      "category": "MedSpa & Aesthetics",
+      "kind": "medspa",
+      "region": "US #1",
+      "city": "Boca Raton, FL",
+      "phone": "(561) 257-3843",
+      "email": "info@peacelovemed.com",
+      "website": "https://peacelovemed.com/",
+      "theme": "rose",
+      "tagline": "Elevated facial rejuvenation, laser care, and aesthetic wellness in Boca Raton.",
+      "auditNote": "5.4s load speed on a DIY template with no instant on-site consultation scheduler."
+    },
+    "dermagen-spa-boca": {
+      "name": "Dermagen Spa",
+      "shortName": "Dermagen Spa",
+      "category": "MedSpa & Skin Clinic",
+      "kind": "medspa",
+      "region": "US #1",
+      "city": "Boca Raton, FL",
+      "phone": "",
+      "email": "info@dermagenspa.com",
+      "website": "https://dermagenspa.com/",
+      "theme": "rose",
+      "tagline": "Results-driven clinical facials and skin renewal in Boca Raton.",
+      "auditNote": "10.8s load time on a Shopify store setup with no clickable phone link or booking widget."
+    },
+    "cosmetica-medspa-boca": {
+      "name": "Cosmetica Med Spa",
+      "shortName": "Cosmetica Med Spa",
+      "category": "MedSpa & Aesthetics",
+      "kind": "medspa",
+      "region": "US #1",
+      "city": "Boca Raton, FL",
+      "phone": "(561) 621-1578",
+      "email": "contact@cosmeticamedspa.com",
+      "website": "https://cosmeticamedspa.com/",
+      "theme": "rose",
+      "tagline": "Bespoke non-surgical aesthetic treatments and skin rejuvenation in Boca Raton.",
+      "auditNote": "4.1s–5.1s load time and no instant real-time consultation booking widget."
+    },
+    "mydental-gilbert": {
+      "name": "My Dental Dentistry & Implants",
+      "shortName": "My Dental AZ",
+      "category": "Dental & Implants",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Gilbert, AZ",
+      "phone": "(480) 712-2185",
+      "email": "info@mydentalaz.com",
+      "website": "https://mydentalaz.com/",
+      "theme": "emerald",
+      "tagline": "Modern family dentistry and dental implants serving Gilbert, AZ.",
+      "auditNote": "2.8s–4.0s load, no booking widget, and a broken mailto:info@mydentalschool.com link on your site."
+    },
+    "advanced-dentistry-charlotte": {
+      "name": "Advanced Dentistry of Charlotte",
+      "shortName": "Advanced Dentistry",
+      "category": "Cosmetic Dental Clinic",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Charlotte, NC",
+      "phone": "(704) 337-8070",
+      "email": "info@smilesatisfaction.com",
+      "website": "https://www.smilesatisfaction.com/",
+      "theme": "navy",
+      "tagline": "High-trust cosmetic, implant, and restorative dentistry in Charlotte.",
+      "auditNote": "2.7s–7.8s load time with no prominent hero CTA or instant booking widget."
+    },
+    "new-image-franklin": {
+      "name": "New Image Dentistry",
+      "shortName": "New Image Dentistry",
+      "category": "Cosmetic Dental Clinic",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Franklin, TN",
+      "phone": "(615) 591-4490",
+      "email": "info@smilesnashville.com",
+      "website": "https://smilesnashville.com/",
+      "theme": "emerald",
+      "tagline": "Comprehensive cosmetic and family care in Franklin with direct, on-site booking.",
+      "auditNote": "12.1s load speed and clicking 'Book Online' currently sends patients off-site to Zocdoc."
+    },
+    "tncld-franklin": {
+      "name": "Tennessee Center for Laser Dentistry",
+      "shortName": "TN Laser Dentistry",
+      "category": "Laser & Implant Dentistry",
+      "kind": "dental",
+      "region": "US #1",
+      "city": "Franklin, TN",
+      "phone": "(615) 595-8070",
+      "email": "annette@tncld.com",
+      "website": "https://tncld.com/",
+      "theme": "navy",
+      "tagline": "Minimally invasive laser and restorative dentistry in Franklin, TN.",
+      "auditNote": "4.7s Chrome load time and no instant real-time online scheduling widget."
+    },
+    "oakville-dental-implant": {
+      "name": "Oakville Dental Implants Studio",
+      "shortName": "Oakville Implants",
+      "category": "Implant Studio",
+      "kind": "implant",
+      "region": "CA #2",
+      "city": "Oakville, ON",
+      "phone": "(289) 813-4900",
+      "email": "care@oakvilledentalstudio.ca",
+      "website": "https://oakvilledentalimplant.ca/",
+      "theme": "navy",
+      "tagline": "Precision implant and restorative dentistry for Oakville patients.",
+      "auditNote": "2.2s–2.6s load without an instant booking widget or clear hero consultation CTA."
+    },
+    "palermo-village-oakville": {
+      "name": "Palermo Village Dental",
+      "shortName": "Palermo Dental",
+      "category": "Family & Cosmetic Dental",
+      "kind": "dental",
+      "region": "CA #2",
+      "city": "Oakville, ON",
+      "phone": "(647) 584-0017",
+      "email": "info@palermovillagedental.com",
+      "website": "https://palermovillagedental.com/",
+      "theme": "emerald",
+      "tagline": "Friendly family, cosmetic, and sleep dentistry in Oakville.",
+      "auditNote": "3.6s–6.0s load speed, a 'SLEEP APENA' typo in the footer, and no instant booking widget."
+    },
+    "philosophy-md-victoria": {
+      "name": "Philosophy MD",
+      "shortName": "Philosophy MD",
+      "category": "Medical Aesthetics",
+      "kind": "medspa",
+      "region": "CA #2",
+      "city": "Victoria, BC",
+      "phone": "(250) 889-1658",
+      "email": "hello@philosophymd.com",
+      "website": "https://philosophymd.com/",
+      "theme": "rose",
+      "tagline": "Physician-led medical aesthetics and skin health in Victoria, BC.",
+      "auditNote": "5.2s–9.7s slow page load and no instant online consultation scheduler."
+    },
+    "fairlands-dental-guildford": {
+      "name": "Fairlands Dental & Implant Centre",
+      "shortName": "Fairlands Dental",
+      "category": "Dental & Implant Centre",
+      "kind": "implant",
+      "region": "UK #3",
+      "city": "Guildford, UK",
+      "currency": "£",
+      "phone": "01483 233 823",
+      "email": "info@fairlandsdental.co.uk",
+      "website": "https://www.fairlandsdental.co.uk/",
+      "theme": "emerald",
+      "tagline": "Private family, cosmetic, and implant dentistry in Guildford.",
+      "auditNote": "3.2s server load time and no instant 24/7 online booking concierge."
+    },
+    "widcombe-dental-bath": {
+      "name": "Widcombe Dental Practice (Legacy Smile)",
+      "shortName": "Widcombe Dental",
+      "category": "Private Dental Practice",
+      "kind": "dental",
+      "region": "UK #3",
+      "city": "Bath, UK",
+      "currency": "£",
+      "phone": "01225 317 681",
+      "email": "info@widcombedental.co.uk",
+      "website": "https://widcombedentalpractice.co.uk/",
+      "theme": "navy",
+      "tagline": "Calm, patient-centered private dentistry in the heart of Bath.",
+      "auditNote": "4.1s–5.8s load time and no instant online consultation booking widget."
+    },
+    "brisbane-implant-perio": {
+      "name": "Brisbane Implant Dentistry & Perio Care",
+      "shortName": "Brisbane Perio Care",
+      "category": "Implant & Periodontal Care",
+      "kind": "implant",
+      "region": "AU Bonus",
+      "city": "Brisbane, AU",
+      "currency": "A$",
+      "phone": "(07) 3350 4344",
+      "email": "admin@periocare.com.au",
+      "website": "https://periocare.com.au/",
+      "theme": "emerald",
+      "tagline": "Specialist dental implants and periodontal care in Brisbane.",
+      "auditNote": "DIY builder layout with a © 2021 footer, 3.3s load, and no hero CTA or booking widget."
     }
   }
 }

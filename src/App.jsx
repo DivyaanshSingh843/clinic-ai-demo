@@ -1,4 +1,5 @@
 import clientsData from './data/clients.json';
+import { resolveClient } from './data/resolveClient';
 import ClinicLanding from './components/ClinicLanding';
 import LeadDirectory from './components/LeadDirectory';
 
@@ -12,7 +13,7 @@ export default function App() {
 
   const requestedSlug = params.get('c') || clientsData.defaultSlug;
   const slug = clientsData.clients[requestedSlug] ? requestedSlug : clientsData.defaultSlug;
-  const client = clientsData.clients[slug];
+  const client = resolveClient(clientsData.clients[slug]);
   const isPreview = params.get('preview') !== '0';
 
   return (
