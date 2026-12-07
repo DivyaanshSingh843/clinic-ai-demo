@@ -1,0 +1,130 @@
+{
+  "studio": {
+    "founder": "Divyansh",
+    "credential": "Full-Stack & AI Engineer (IIT Kanpur)",
+    "brandName": "KanpurCraft AI Studio",
+    "email": "divyanshshakya843@gmail.com",
+    "whatsappOrCalendly": "mailto:divyanshshakya843@gmail.com?subject=Claiming%20My%2048-Hour%20Clinic%20Website",
+    "offerPrice": "$400",
+    "turnaround": "48 hours"
+  },
+  "defaultSlug": "apex-dental-austin",
+  "clients": {
+    "apex-dental-austin": {
+      "name": "Apex Family & Cosmetic Dental",
+      "shortName": "Apex Dental",
+      "category": "Dental Clinic",
+      "city": "Austin, TX",
+      "address": "2408 South Congress Ave, Suite 110, Austin, TX 78704",
+      "phone": "(512) 555-0194",
+      "email": "care@apexdentalaustin.example",
+      "rating": "4.9",
+      "reviewCount": 214,
+      "theme": "emerald",
+      "tagline": "Modern cosmetic, implant, and family dentistry without the wait.",
+      "hours": "Mon–Fri 8:00 AM – 6:00 PM · Sat 9:00 AM – 2:00 PM",
+      "insuranceNote": "Most major PPO plans accepted · 0% APR financing available",
+      "services": [
+        {
+          "name": "Invisalign & Clear Aligners",
+          "price": "From $149/mo",
+          "duration": "30-min 3D scan",
+          "description": "Digital intraoral scanning with same-day smile simulation and predictable alignment."
+        },
+        {
+          "name": "Porcelain Veneers & Whitening",
+          "price": "From $395",
+          "duration": "1–2 visits",
+          "description": "Natural-translucency veneers and sensitivity-free chairside whitening."
+        },
+        {
+          "name": "Single-Tooth Implants",
+          "price": "Free CT consult",
+          "duration": "Guided 3D placement",
+          "description": "Permanent, titanium-guided implants designed to match your natural bite."
+        },
+        {
+          "name": "Same-Day Emergency Care",
+          "price": "Same-day slots",
+          "duration": "45-min relief",
+          "description": "Immediate evaluation for toothaches, chipped teeth, or lost crowns."
+        }
+      ],
+      "testimonials": [
+        {
+          "author": "Rachel M.",
+          "treatment": "Invisalign",
+          "quote": "Booked online at 10 PM and had my 3D scan the next afternoon. Zero waiting room stress."
+        },
+        {
+          "author": "David K.",
+          "treatment": "Dental Implant",
+          "quote": "Transparent pricing upfront and the gentlest team in Austin."
+        },
+        {
+          "author": "Priya S.",
+          "treatment": "Whitening & Cleaning",
+          "quote": "Everything felt calm, modern, and clear from the first message."
+        }
+      ]
+    },
+    "lumina-medspa-london": {
+      "name": "Lumina Aesthetics & MedSpa",
+      "shortName": "Lumina MedSpa",
+      "category": "MedSpa & Skin Clinic",
+      "city": "Chelsea, London",
+      "address": "118 King's Road, Chelsea, London SW3 4TX",
+      "phone": "+44 20 7946 0821",
+      "email": "concierge@luminamedspa.example",
+      "rating": "4.8",
+      "reviewCount": 168,
+      "theme": "rose",
+      "tagline": "Doctor-led skin rejuvenation, laser facials, and subtle aesthetic medicine.",
+      "hours": "Tue–Sat 9:30 AM – 7:00 PM",
+      "insuranceNote": "Complimentary clinician skin assessment on first visit",
+      "services": [
+        {
+          "name": "HydraFacial & Medical Peels",
+          "price": "From £165",
+          "duration": "45 mins",
+          "description": "Deep lymphatic cleansing, hydration infusion, and barrier restoration."
+        },
+        {
+          "name": "BBL & Laser Skin Renewal",
+          "price": "From £290",
+          "duration": "40 mins",
+          "description": "Targeted pigment, redness, and collagen remodeling with minimal downtime."
+        },
+        {
+          "name": "Subtle Anti-Wrinkle & Skin Boosters",
+          "price": "Doctor-led",
+          "duration": "30 mins",
+          "description": "Conservative, anatomy-first treatments tailored to natural expression."
+        },
+        {
+          "name": "Acne & Scar Remodeling",
+          "price": "Custom plan",
+          "duration": "45 mins",
+          "description": "RF microneedling paired with medical-grade skincare protocols."
+        }
+      ],
+      "testimonials": [
+        {
+          "author": "Charlotte H.",
+          "treatment": "Laser Renewal",
+          "quote": "Finally a clinic that listens and gives honest, understated results."
+        },
+        {
+          "author": "Elena P.",
+          "treatment": "HydraFacial",
+          "quote": "Instant booking confirmation and zero pushy upselling."
+        },
+        {
+          "author": "Marcus T.",
+          "treatment": "Skin Booster",
+          "quote": "Spotless clinic and clear aftercare follow-up."
+        }
+      ]
+    }
+  }
+}
