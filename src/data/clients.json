@@ -50,7 +50,8 @@
       "website": "https://www.forteimplantcenter.com/",
       "theme": "navy",
       "tagline": "Dedicated dental implant and full-arch restoration led by Dr. Lee Fitzgerald.",
-      "auditNote": "3.3s–6.0s load speed and no real-time implant consultation scheduler on the homepage."
+      "auditNote": "3.3s–6.0s load speed and no real-time implant consultation scheduler on the homepage.",
+      "sent": true
     },
     "ruaa-medspa-sugarland": {
       "name": "Ruaa MedSpa",
@@ -120,7 +121,8 @@
       "website": "https://www.implantcenternearme.com/",
       "theme": "navy",
       "tagline": "Comprehensive dental implants and smile reconstruction in Naples, FL.",
-      "auditNote": "9.2s page load and your hero 'Book Now' button currently points to a dead # anchor."
+      "auditNote": "9.2s page load and your hero 'Book Now' button currently points to a dead # anchor.",
+      "sent": true
     },
     "peace-love-med-boca": {
       "name": "Peace Love Med Aesthetic Rejuvenation",
@@ -305,7 +307,7 @@
       "website": "https://periocare.com.au/",
       "theme": "emerald",
       "tagline": "Specialist dental implants and periodontal care in Brisbane.",
-      "auditNote": "DIY builder layout with a © 2021 footer, 3.3s load, and no hero CTA or booking widget."
+      "auditNote": "a DIY builder layout with a © 2021 footer, 3.3s load, and no hero CTA or booking widget."
     }
   }
 }
