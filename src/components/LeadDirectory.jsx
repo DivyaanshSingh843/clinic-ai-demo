@@ -35,12 +35,13 @@ export default function LeadDirectory({ clients, studio }) {
   function buildPitch(slug, c) {
     const url = `${origin}/?c=${slug}`;
     const siteLabel = c.website ? c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') : 'your current website';
-    const auditLine = c.auditNote
-      ? `I checked ${siteLabel} and noticed: ${c.auditNote}`
+    const auditText = c.auditNote ? c.auditNote.charAt(0).toLowerCase() + c.auditNote.slice(1) : '';
+    const auditLine = auditText
+      ? `I checked ${siteLabel} and noticed ${auditText}`
       : `I checked ${siteLabel} and noticed there isn't an instant 24/7 booking concierge for mobile visitors.`;
     const priceLabel = c.currency === '£' ? `${studio.offerPrice} (~£320)` : studio.offerPrice;
 
-    return `Hi ${c.shortName} team,\n\n${auditLine}\n\nI'm ${studio.founder} (${studio.credential}), and I built a fast, mobile-first interactive preview specifically for ${c.name} so you can test it right now:\n${url}\n\nTry clicking "Ask AI Receptionist" in the bottom right—it answers treatment questions and captures patient bookings in 30 seconds.\n\nIf you'd like me to put this live on your domain with instant clinic alerts in ${studio.turnaround}, it's ${priceLabel} flat (50% to start, 50% once live). Worth a quick look?\n\n— ${studio.founder}\n${studio.email}`;
+    return `Hi ${c.shortName} team,\n\n${auditLine}\n\nI'm ${studio.founder} (${studio.credential}), and I built a fast, mobile-first interactive preview specifically for ${c.name} so you can test it right now:\n${url}\n\nTry clicking "Ask AI Receptionist" in the bottom right—it answers treatment questions and captures patient bookings in 30 seconds.\n\nIf you'd like me to put this live on your domain with instant clinic alerts in ${studio.turnaround}, it's ${priceLabel} flat (50% to start, 50% once live). Worth a quick look?\n\n— ${studio.founder}`;
   }
 
   const total = Object.keys(clients).length;
